@@ -110,7 +110,7 @@ copied from one place in your app to another and still decrypt. Use it every tim
 
 ---------------------------------------------------------------------------------------------
 
-## 5. What BAT does NOT do (honest limits)
+## 5. What BAT does NOT do 
 
 - **No protection from malware or a compromised device** while data is decrypted in memory.
 - **Not rollback-proof**: someone can restore an older valid encrypted copy; encryption can't tell it's old.
